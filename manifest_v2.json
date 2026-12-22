@@ -1,0 +1,58 @@
+{
+  "item": {
+    "id": "979894412527",
+    "restype": "watchface",
+    "name": "小米手环移植Iwatch“调色盘”表盘",
+    "description": "小米手环移植Applewatch“调色盘”表盘，还原了Apple的几种比较好看的颜色跟调色盘的色彩过度，对。",
+    "preview": [
+      "media/预选总览.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "bandbbs_5271996",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.3",
+      "file_name": "downloads/Palette_8Colors_Band10.face",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "0.0.3",
+      "file_name": "downloads/Palette_8Colors_Band10.face",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "0.0.3",
+      "file_name": "downloads/Palette_D_Band10Pro.face",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "0.0.3",
+      "file_name": "downloads/Palette_8Colors_Band10.face",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "0.0.3",
+      "file_name": "downloads/Palette_8Colors_Band10.face",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "0.0.3",
+      "file_name": "downloads/Palette_8Colors_Band9.face",
+      "versionCode": 3
+    },
+    "xmb9p": {
+      "version": "0.0.3",
+      "file_name": "downloads/Palette_D_Band9Pro.face",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
